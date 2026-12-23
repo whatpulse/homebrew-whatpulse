@@ -1,11 +1,11 @@
 cask 'whatpulse' do
   desc 'WhatPulse'
   homepage 'https://whatpulse.org'
-  version '7.0.2'
+  version '7.0.3'
   depends_on cask: 'whatpulse_chmodbpf'
 
   url "https://releases.whatpulse.org/archives/#{version}/macos/whatpulse-mac-#{version}.dmg"
-  sha256 '9165d7d3484e38d428e7f7b7de8f3cf3d6a05745412f18340efb97216e6baa49'
+  sha256 '9c43bc92f6da4444a2252147e3dd539de57ede19532e3ace2c89b949333da22b'
 
   livecheck do
     url 'https://whatpulse.org/downloads/'
